@@ -1,0 +1,39 @@
+{
+  "_format": "hh3-sol-build-info-1",
+  "id": "solc-0_8_28-13746dbef041e3934a8513f121e567ee3109591d",
+  "solcVersion": "0.8.28",
+  "solcLongVersion": "0.8.28+commit.7893614a",
+  "userSourceNameMap": {
+    "contracts/documentregistry.sol": "project/contracts/documentregistry.sol"
+  },
+  "input": {
+    "language": "Solidity",
+    "settings": {
+      "evmVersion": "cancun",
+      "optimizer": {
+        "enabled": true,
+        "runs": 200
+      },
+      "outputSelection": {
+        "*": {
+          "": [
+            "ast"
+          ],
+          "*": [
+            "abi",
+            "evm.bytecode",
+            "evm.deployedBytecode",
+            "evm.methodIdentifiers",
+            "metadata"
+          ]
+        }
+      },
+      "remappings": []
+    },
+    "sources": {
+      "project/contracts/documentregistry.sol": {
+        "content": "// SPDX-License-Identifier: MIT\r\npragma solidity ^0.8.24;\r\n\r\ncontract DocumentRegistry {\r\n    // We store the hash and the time it was \"notarized\"\r\n    mapping(bytes32 => uint256) public docs;\r\n\r\n    event DocumentStored(bytes32 indexed docHash, uint256 timestamp);\r\n\r\n    function storeDocument(bytes32 _hash) public {\r\n        require(docs[_hash] == 0, \"This document fingerprint is already on the blockchain!\");\r\n        docs[_hash] = block.timestamp;\r\n        emit DocumentStored(_hash, block.timestamp);\r\n    }\r\n\r\n    function verifyDocument(bytes32 _hash) public view returns (bool, uint256) {\r\n        return (docs[_hash] > 0, docs[_hash]);\r\n    }\r\n}"
+      }
+    }
+  }
+}

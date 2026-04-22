@@ -1,0 +1,89 @@
+{
+  "_format": "hh3-artifact-1",
+  "contractName": "DocumentRegistry",
+  "sourceName": "contracts/documentregistry.sol",
+  "abi": [
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "bytes32",
+          "name": "docHash",
+          "type": "bytes32"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "timestamp",
+          "type": "uint256"
+        }
+      ],
+      "name": "DocumentStored",
+      "type": "event"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "bytes32",
+          "name": "",
+          "type": "bytes32"
+        }
+      ],
+      "name": "docs",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "bytes32",
+          "name": "_hash",
+          "type": "bytes32"
+        }
+      ],
+      "name": "storeDocument",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "bytes32",
+          "name": "_hash",
+          "type": "bytes32"
+        }
+      ],
+      "name": "verifyDocument",
+      "outputs": [
+        {
+          "internalType": "bool",
+          "name": "",
+          "type": "bool"
+        },
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    }
+  ],
+  "bytecode": "0x6080604052348015600e575f5ffd5b506101de8061001c5f395ff3fe608060405234801561000f575f5ffd5b506004361061003f575f3560e01c80636fca1744146100435780639ed946f414610075578063fe35089f1461008a575b5f5ffd5b610062610051366004610191565b5f6020819052908152604090205481565b6040519081526020015b60405180910390f35b610088610083366004610191565b6100c3565b005b6100ac610098366004610191565b5f9081526020819052604090205480151591565b60408051921515835260208301919091520161006c565b5f81815260208190526040902054156101485760405162461bcd60e51b815260206004820152603760248201527f5468697320646f63756d656e742066696e6765727072696e7420697320616c7260448201527f65616479206f6e2074686520626c6f636b636861696e21000000000000000000606482015260840160405180910390fd5b5f81815260208181526040918290204290819055915191825282917f6b981b21e4251296cd91a8cdc4ec9b0052dc268b265d346ae15f39838df26b58910160405180910390a250565b5f602082840312156101a1575f5ffd5b503591905056fea2646970667358221220250e3e186eb4374f05ad55a7b90df1e43931d7782c25f113bd4a0cfa3c6f879b64736f6c634300081c0033",
+  "deployedBytecode": "0x608060405234801561000f575f5ffd5b506004361061003f575f3560e01c80636fca1744146100435780639ed946f414610075578063fe35089f1461008a575b5f5ffd5b610062610051366004610191565b5f6020819052908152604090205481565b6040519081526020015b60405180910390f35b610088610083366004610191565b6100c3565b005b6100ac610098366004610191565b5f9081526020819052604090205480151591565b60408051921515835260208301919091520161006c565b5f81815260208190526040902054156101485760405162461bcd60e51b815260206004820152603760248201527f5468697320646f63756d656e742066696e6765727072696e7420697320616c7260448201527f65616479206f6e2074686520626c6f636b636861696e21000000000000000000606482015260840160405180910390fd5b5f81815260208181526040918290204290819055915191825282917f6b981b21e4251296cd91a8cdc4ec9b0052dc268b265d346ae15f39838df26b58910160405180910390a250565b5f602082840312156101a1575f5ffd5b503591905056fea2646970667358221220250e3e186eb4374f05ad55a7b90df1e43931d7782c25f113bd4a0cfa3c6f879b64736f6c634300081c0033",
+  "linkReferences": {},
+  "deployedLinkReferences": {},
+  "immutableReferences": {},
+  "inputSourceName": "project/contracts/documentregistry.sol",
+  "buildInfoId": "solc-0_8_28-13746dbef041e3934a8513f121e567ee3109591d"
+}

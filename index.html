@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">    
+<head>
+    <meta charset="UTF-8">
+    <title>Digital Truth Machine | Blockchain Notary</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <h1><i class="fas fa-shield-alt"></i> Digital Truth Machine</h1>
+
+        <div class="card-grid">
+            <div class="glass-card" id="lock-zone">
+                <i class="fas fa-lock-open" style="font-size: 3rem; color: var(--primary-blue);"></i>
+                <h2>1. Lock Document</h2>
+                <p>AI Forensic Scanner Active 🤖</p>
+                <input type="file" id="lock-input" hidden>
+                <button onclick="document.getElementById('lock-input').click()" class="btn">Select File</button>
+                <p id="lock-filename" style="margin-top: 10px; font-size: 0.8rem;"></p>
+                <button onclick="handleLock()" id="lock-btn" class="main-btn blue">Secure on Blockchain</button>
+            </div>
+
+            <div class="glass-card" id="verify-zone">
+                <i class="fas fa-search" style="font-size: 3rem; color: var(--primary-green);"></i>
+                <h2>2. Verify Truth</h2>
+                <p>Blockchain Searcher Active 🔍</p>
+                <input type="file" id="verify-input" hidden>
+                <button onclick="document.getElementById('verify-input').click()" class="btn">Select File</button>
+                <p id="verify-filename" style="margin-top: 10px; font-size: 0.8rem;"></p>
+                <button onclick="handleVerify()" id="verify-btn" class="main-btn green">Check Authenticity</button>
+            </div>
+        </div>
+
+        <div class="history-section">
+            <h3><i class="fas fa-list-ul"></i> Live Blockchain Ledger</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>File Name</th>
+                        <th>Hash Fingerprint</th>
+                        <th>Timestamp</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="ledger-body">
+                    </tbody>
+            </table>
+        </div>
+        
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
